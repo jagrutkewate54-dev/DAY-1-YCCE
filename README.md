@@ -1,4 +1,4 @@
-# DAY-1-YCCE
+# Streamlit playground · CSV preview and interactive widgets
 
 A beginner-friendly Streamlit web app demonstrating common Streamlit widgets, charts, forms, CSV uploads, images, and video embedding.
 
@@ -14,7 +14,7 @@ A beginner-friendly Streamlit web app demonstrating common Streamlit widgets, ch
 
 ## Requirements
 
-- Python 3.9 or newer
+- Suggested environment: Python 3.11
 - Packages listed in `requirements.txt`
 
 ## Installation
@@ -23,20 +23,20 @@ A beginner-friendly Streamlit web app demonstrating common Streamlit widgets, ch
 git clone https://github.com/jagrutkewate54-dev/DAY-1-YCCE.git
 cd DAY-1-YCCE
 python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+source .venv/bin/activate  # Linux or macOS
 ```
 
 On Windows, activate the virtual environment with:
 
 ```bash
-.venv\Scripts\activate
+.venv\Scripts\Activate.ps1
 ```
 
 ## Run the App
 
 ```bash
-streamlit run app.py
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
 Streamlit will print a local URL, usually `http://localhost:8501`, that you can open in a browser.
@@ -50,6 +50,16 @@ Streamlit will print a local URL, usually `http://localhost:8501`, that you can 
 └── README.md        # Project documentation
 ```
 
-## Usage
+## Try a two-row dataset
 
-Enter a name and select **Greet** to display a greeting. Explore the sidebar and widgets in the app, upload a CSV file to preview its contents, or switch between the chart and table view options.
+Save this sample as `readings.csv`, then select **Upload a CSV**.
+
+```csv
+sensor,temperature_c
+A,26
+B,29
+```
+
+The preview should show two rows and two columns. The line and bar charts use fresh random values on reruns, independently of the uploaded file.
+
+Enter a name and click **Greet**, then toggle **Show Details**. The view selector displays placeholder messages. The login form demonstrates form submission only. Use dummy values because it does not authenticate users.
